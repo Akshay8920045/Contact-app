@@ -1,0 +1,22 @@
+.container {
+  width: 350px;
+  margin: auto;
+  margin-top: 30px;
+  font-family: Arial;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+}
+
+button {
+  margin-right: 5px;
+  padding: 6px 10px;
+}
+
+.item {
+  border-bottom: 1px solid #ddd;
+  margin-top: 10px;
+}
